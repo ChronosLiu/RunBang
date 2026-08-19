@@ -1,3 +1,5 @@
+
+
 # RunBang
 跑步帮app
 
@@ -5,7 +7,7 @@
 
 采用Material Design设计原则，使用Bmob后端云，百度地图SDK,ImageLoader等实现
 
-应用官网： http://fir.im/runbang
+应用官网： http://runbang.bmob.cn
 
 注意：
  1、后端使用Bmob后端云，可能长时间未调用API，Bmob关闭应用,会导致出现无法登陆，无法注册、服务器错误等。。
@@ -33,4 +35,3 @@
 ##About Me
 
 * Email:liuyang8218@163.com
-
